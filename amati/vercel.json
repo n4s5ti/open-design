@@ -1,5 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm ci",
   "functions": {
     "api/index.js": {
       "includeFiles": "sandbox/auth-proxy.mjs",
