@@ -10,7 +10,7 @@ AMATI admin → Design opens this service. AMATI decides who may enter and signs
 
 | Variable                    | What                                                                                                                       |
 | --------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| `AMATI_GRANT_PUBLIC_KEY`    | SPKI PEM public half of AMATI's `OPEN_DESIGN_GRANT_PRIVATE_KEY`. Checks AMATI's links.                                     |
+| `AMATI_GRANT_PUBLIC_KEY`    | SPKI PEM public half of AMATI's `DESIGN_HANDOFF_PRIVATE_KEY`. Checks AMATI's links.                                     |
 | `SANDBOX_GRANT_PRIVATE_KEY` | Ed25519 PKCS#8 PEM, this service's own. Signs the proxy sign-in; only its public key enters the sandbox.                  |
 | `DESIGN_SESSION_SECRET`     | 32 characters or more. Signs the `__Host-amati_design` session cookie (8 hours).                                           |
 | `OPEN_DESIGN_SANDBOX_NAME`  | Sandbox name: letters, digits, `-` and `_`, up to 63 characters.                                                           |
